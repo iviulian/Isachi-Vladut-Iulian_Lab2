@@ -33,13 +33,10 @@ namespace Isachi_Vladut_Iulian_Lab2.Pages.Books
                 .Include(b => b.Publisher)
                 .FirstOrDefaultAsync(m => m.ID == id);
 
-            // AICI ERA EROAREA: Se folosea "book" în loc de "Book"
             if (Book == null)
             {
                 return NotFound();
             }
-
-            // Blocul "else" a fost eliminat complet pentru că era inutil.
 
             return Page();
         }

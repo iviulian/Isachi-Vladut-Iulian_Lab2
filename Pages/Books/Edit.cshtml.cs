@@ -22,9 +22,6 @@ namespace Isachi_Vladut_Iulian_Lab2.Pages.Books
 
         [BindProperty]
         public Book Book { get; set; } = default!;
-
-        // Acesta este codul corect pentru fișierul Pages/Books/Edit.cshtml.cs
-
         public async Task<IActionResult> OnGetAsync(int? id)
         {
             if (id == null)
@@ -32,7 +29,6 @@ namespace Isachi_Vladut_Iulian_Lab2.Pages.Books
                 return NotFound();
             }
 
-            // Aici se încarcă datele cărții, inclusiv autorul și editura
             Book = await _context.Book
                 .Include(b => b.Publisher)
                 .Include(b => b.Author)
@@ -43,7 +39,6 @@ namespace Isachi_Vladut_Iulian_Lab2.Pages.Books
                 return NotFound();
             }
 
-            // Aici se populează listele dropdown pentru Author și Publisher
             ViewData["AuthorID"] = new SelectList(_context.Authors, "ID", "FullName");
             ViewData["PublisherID"] = new SelectList(_context.Set<Publisher>(), "ID", "PublisherName");
 

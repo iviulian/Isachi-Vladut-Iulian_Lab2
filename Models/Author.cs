@@ -17,6 +17,6 @@ namespace Isachi_Vladut_Iulian_Lab2.Models
             }
         }
 
-        public ICollection<Book>? Books { get; set; } // Navigation property
+        public ICollection<Book>? Books { get; set; } 
     }
 }
