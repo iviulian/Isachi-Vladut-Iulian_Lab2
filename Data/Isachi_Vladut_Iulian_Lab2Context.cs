@@ -18,5 +18,6 @@ namespace Isachi_Vladut_Iulian_Lab2.Data
         public DbSet<Isachi_Vladut_Iulian_Lab2.Models.Publisher> Publisher { get; set; } = default!;
         public DbSet<Isachi_Vladut_Iulian_Lab2.Models.Author> Author { get; set; } = default!;
         public DbSet<Isachi_Vladut_Iulian_Lab2.Models.Author> Authors { get; set; }
+        public DbSet<Isachi_Vladut_Iulian_Lab2.Models.Category> Category { get; set; } = default!;
     }
 }
